@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);   
+    gap: 5px;
+    margin: 20px 0;
+    border: 3px solid #666;
+    background-color: #eee;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+    background-color: #ffffff;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    transition: background-color 0.1s;
+}
+
+.cell:hover {
+    background-color: #e0e0e0;
+}
+
+#status {
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+#restart {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+#restart:hover {
+    background-color: #0056b3;
+}
+
+/* Estilos para los jugadores */
+.cell.X {
+    color: #d9534f; 
+}
+
+.cell.O {
+    color: transparent; 
+    /* Establecemos la imagen de fondo */
+    background-image: url('itsec.PNG');
+    background-size: 80%; 
+    background-repeat: no-repeat;
+    background-position: center;
+}
